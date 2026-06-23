@@ -1,0 +1,43 @@
+MIT License
+
+Copyright (c) 2026 Soopoolleaf
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software (the source code, scripts, and tools in this repository)
+and associated documentation files (the "Software"), to deal in the
+Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
+
+---
+
+Data & Trademark Notice
+
+This repository also contains game data (including but not limited to item
+names, stats, descriptions, and category information) collected from
+"Crazy Arcade" (크레이지 아케이드), a game owned and operated by Nexon Korea
+Corporation. The MIT License above applies only to the source code in this
+repository (crawler scripts, parsers, database schema, and site code), and
+does NOT extend to this third-party game data.
+
+All Crazy Arcade game data, names, trademarks, and related assets remain the
+property of Nexon Korea Corporation and/or its licensors. This data is
+provided here for non-commercial, informational, archival, and fan-research
+purposes only. This project is an independent fan project and is not
+affiliated with, endorsed by, or sponsored by Nexon.
+
+If you are a representative of Nexon and have concerns about the data
+included in this repository, please contact [your contact email] and it
+will be addressed promptly.
